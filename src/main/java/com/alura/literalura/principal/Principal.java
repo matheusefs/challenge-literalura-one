@@ -1,13 +1,13 @@
-package com.literalura.literalura.principal;
+package com.alura.literalura.principal;
 
-import com.literalura.literalura.dto.DadosLivro;
-import com.literalura.literalura.dto.DadosResposta;
-import com.literalura.literalura.model.Autor;
-import com.literalura.literalura.model.Livro;
-import com.literalura.literalura.repository.AutorRepository;
-import com.literalura.literalura.repository.LivroRepository;
-import com.literalura.literalura.service.ConsumoApi;
-import com.literalura.literalura.service.ConverteDados;
+import com.alura.literalura.dto.DadosLivro;
+import com.alura.literalura.dto.DadosResposta;
+import com.alura.literalura.model.Autor;
+import com.alura.literalura.model.Livro;
+import com.alura.literalura.repository.AutorRepository;
+import com.alura.literalura.repository.LivroRepository;
+import com.alura.literalura.service.ConsumoApi;
+import com.alura.literalura.service.ConverteDados;
 
 import java.util.List;
 import java.util.Scanner;
